@@ -172,6 +172,8 @@ One employee at a time. Once the first one runs well for a week, add the next ro
 
 ---
 
+Once you have 3 or more employees, run the `ai-employee-setup` skill from [Ai-skills](https://github.com/emmeliedelacruz/ai-skills/tree/main/ai-employee-setup). It maps your skills to agents and draws your AI agent org chart and nightly routine flow.
+
 ## Optional: Skill-Building Setting
 
 At the end of your build, your AI offers a one-time setting that makes it flag every new skill and update as you work. Say yes and it tells you exactly where to add it.

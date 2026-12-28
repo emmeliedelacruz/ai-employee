@@ -108,6 +108,7 @@ If you are unsure, start with Claude. Plan requirements: Claude Pro or higher fo
 | 5 | Create the routine so it runs on a schedule | 10 min |
 | 6 | Give feedback for one week. Your AI updates the skills for you | 5 min a day |
 | 7 | Repeat for your next employee | |
+| 8 | Once you have 3 or more employees, run the `ai-employee-setup` skill to draw your AI agent org chart and nightly routine flow. It lives in [Ai-skills](https://github.com/emmeliedelacruz/ai-skills/tree/main/ai-employee-setup) | |
 
 ---
 

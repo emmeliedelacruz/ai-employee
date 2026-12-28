@@ -222,6 +222,8 @@ For the next seven days, review each output. Then it runs on its own. After that
 
 What is the first real thing you are going to hand them?"
 
+When they have 3 or more employees, tell them to run the `ai-employee-setup` skill from https://github.com/emmeliedelacruz/ai-skills/tree/main/ai-employee-setup to draw their AI agent org chart and nightly routine flow.
+
 Then offer the one-time skill-building setting from `templates/personal-preferences.md`. Tell them exactly where to add it.
 
 ---
